@@ -39,8 +39,8 @@ function Check({ ok }: { ok: boolean }) {
 
 const STEPS = [
   { title: "Search any app", body: "Yours or a competitor's, on Google Play or the App Store India. No SDK, nothing to install." },
-  { title: "Raay reads every review", body: "The latest ~250 reviews, each tagged by topic, mood, severity and language, Hinglish included." },
-  { title: "Fix what matters", body: "A ranked fix list with real quotes, churn alerts, release verdicts and reply drafts." },
+  { title: "Raay reads the reviews", body: "The latest ~250 reviews, each tagged by topic, mood, severity and language, Hinglish included." },
+  { title: "Fix what matters", body: "A ranked fix list with real quotes, churn signals, release verdicts and reply drafts." },
 ];
 
 const CHATBOT = [
@@ -54,7 +54,7 @@ const CHATBOT = [
 const RAAY = [
   "Fetches the latest reviews from both stores for you",
   "Built for code-mixed Hinglish and Indian scripts",
-  "Tracks every release and tells you what changed",
+  "Compares recent releases and tells you what changed",
   "Compares you with rivals and spots who's switching",
   "Every answer cites the real reviews behind it",
 ];
@@ -106,8 +106,8 @@ export default function Home() {
             <span className="text-accent-gradient">what to fix.</span>
           </h1>
           <p className="mt-6 mx-auto max-w-2xl text-lg sm:text-xl text-ink-2 leading-relaxed">
-            Raay reads every Play Store and App Store review, in Hinglish, Hindi, Tamil or English, and turns them into a
-            ranked fix list, churn alerts and replies in your users&apos; own language.
+            Raay reads the latest Play Store and App Store reviews, in Hinglish, Hindi, Tamil or English, and turns them into
+            a ranked fix list, churn signals and reply drafts in your users&apos; own language.
           </p>
           <div className="mt-10 mx-auto max-w-2xl text-left">
             <AppSearch size="lg" placeholder="Search any app or paste a Play Store / App Store link" />
@@ -153,7 +153,7 @@ export default function Home() {
 
       {/* How it works */}
       <section id="how" className="mx-auto max-w-6xl px-4 py-24 scroll-mt-16">
-        <SectionHead eyebrow="How it works" title="From a store link to a fix list in 20 seconds" />
+        <SectionHead eyebrow="How it works" title="From a store link to a fix list in about a minute" />
         <ol className="mt-14 grid gap-5 md:grid-cols-3 reveal">
           {STEPS.map((s, i) => (
             <li key={s.title} className="relative rounded-3xl border border-border bg-surface p-7">
@@ -178,7 +178,7 @@ export default function Home() {
           <SectionHead
             eyebrow="India App Pulse"
             title="How happy are users with India's top apps?"
-            sub="Raay checks 18 popular Indian apps every 6 hours. These six have the most unhappy reviews right now."
+            sub="Raay ranks 18 popular Indian apps by their latest reviews. These six had the most unhappy ones at the last refresh."
           />
           <div className="mt-14 mx-auto max-w-4xl reveal">
             <PulseRanking limit={6} />
@@ -202,7 +202,7 @@ export default function Home() {
         <SectionHead
           eyebrow="Why Raay"
           title="More than a chatbot with your reviews pasted in"
-          sub="A chatbot only sees what you copy into it, once. Raay fetches the data itself, keeps it current, and compares releases and rivals."
+          sub="A chatbot only sees what you copy into it, once. Raay fetches the latest reviews itself, and compares releases and rivals."
         />
         <div className="mt-14 grid gap-5 md:grid-cols-2 reveal">
           <div className="rounded-3xl border border-border bg-surface p-7 sm:p-8">
@@ -266,7 +266,7 @@ export default function Home() {
           <div aria-hidden className="absolute inset-0 bg-[radial-gradient(50%_80%_at_50%_0%,rgba(255,122,46,0.35),transparent)]" />
           <div className="relative">
             <h2 className="text-3xl sm:text-[2.6rem] leading-[1.1] font-semibold tracking-[-0.03em]">See what your users are saying</h2>
-            <p className="mt-3 opacity-75">Pick any app. Your first report is free and ready in about 20 seconds.</p>
+            <p className="mt-3 opacity-75">Pick any app. Your first report is free and ready in about a minute.</p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <Link href="/sign-up" className="h-12 px-7 inline-flex items-center rounded-full bg-accent text-accent-ink text-sm font-semibold">
                 Try Raay free

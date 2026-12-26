@@ -512,9 +512,9 @@ export default function Report({ store, id }: { store: Store; id: string }) {
 
       <div className="mt-12 rounded-xl bg-ink text-bg p-6 sm:p-8 flex flex-wrap items-center gap-4">
         <div className="flex-1 min-w-[16rem]">
-          <p className="text-lg font-semibold">Get this report every morning in Slack</p>
+          <p className="text-lg font-semibold">Get 150 fresh AI reports a month</p>
           <p className="text-sm opacity-80 mt-1">
-            Track {app.title} and 3 competitors daily, with alerts when a release goes bad. Starter plan, ₹2,999/month.
+            Run them on {app.title}, its competitors or any other app, and ask Raay up to 1,000 questions. Starter plan, ₹2,999/month.
           </p>
         </div>
         <a

@@ -28,7 +28,7 @@ export default function LivePill() {
           reviews are unhappy
         </span>
       ) : (
-        <span>India App Pulse: 18 popular apps, tracked every 6 hours</span>
+        <span>India App Pulse: 18 popular apps, ranked by recent reviews</span>
       )}
       <span aria-hidden className="text-ink-3">→</span>
     </Link>

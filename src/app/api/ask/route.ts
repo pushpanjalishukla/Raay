@@ -28,7 +28,7 @@ export async function POST(req: NextRequest) {
     const message = {
       login: `Sign in to ask Raay. Every account gets ${FREE_LIMITS.question} free questions.`,
       upgrade: `You've used your ${FREE_LIMITS.question} free questions. Pick a plan to keep asking.`,
-      quota: "You've used this month's questions on your plan. Upgrade to keep asking.",
+      quota: "You've used this month's questions on your plan. They reset on the 1st of next month, or move from Starter to Growth for more.",
       busy: "Free questions are at capacity right now. Please try again later.",
     }[allowance.gate];
     return Response.json({ error: message, gate: allowance.gate }, { status: 402 });

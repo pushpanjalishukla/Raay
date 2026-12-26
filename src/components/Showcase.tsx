@@ -90,7 +90,7 @@ export default function Showcase() {
                   {live ? (
                     <>
                       <span className="inline-flex items-center gap-1.5 text-good font-medium">
-                        <span className="w-1.5 h-1.5 rounded-full bg-good" /> Live report
+                        <span className="w-1.5 h-1.5 rounded-full bg-good" /> Real report
                       </span>{" "}
                       · {snap.total} latest Play Store reviews · {date}
                     </>

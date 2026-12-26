@@ -116,7 +116,7 @@ export default function PricingPlans() {
             >
               {c.key === "starter" && (
                 <span className="absolute -top-3 left-6 text-xs px-2.5 py-1 rounded-full bg-accent text-accent-ink font-medium">
-                  Most popular
+                  Recommended
                 </span>
               )}
               <h3 className="font-semibold">{c.name}</h3>

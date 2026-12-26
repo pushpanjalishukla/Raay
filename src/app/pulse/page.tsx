@@ -11,7 +11,7 @@ export default function PulsePage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-16">
       <div className="max-w-2xl">
-        <p className="text-sm font-semibold text-accent">India App Pulse · updated every 6 hours</p>
+        <p className="text-sm font-semibold text-accent">India App Pulse · refreshed when visited, at most every 6 hours</p>
         <h1 className="mt-3 text-4xl sm:text-5xl font-semibold tracking-[-0.03em]">How happy are users with India&apos;s top apps?</h1>
         <p className="mt-4 text-lg text-ink-2">
           18 popular apps, ranked by the share of unhappy reviews in their latest Play Store feedback. Filter by category,

@@ -16,14 +16,14 @@ export const PLANS: Record<
   starter: {
     name: "Starter",
     price: 2999,
-    tagline: "For one app team tracking its rivals",
+    tagline: "For one app team comparing itself with rivals",
     limits: { report: 150, question: 1000 },
     features: [
       "150 fresh AI reports a month",
       "1,000 Ask Raay questions a month",
-      "Churn & rival tracking",
+      "Churn signals & rival mentions",
       "Release verdicts & rating waterfall",
-      "CSV, PDF & Slack digest exports",
+      "CSV, PDF & copy-paste Slack digest",
     ],
   },
   growth: {
@@ -35,8 +35,7 @@ export const PLANS: Record<
       "600 fresh AI reports a month",
       "5,000 Ask Raay questions a month",
       "Everything in Starter",
-      "Priority analysis queue",
-      "Early access to alerts & API",
+      "4× Starter's reports, 5× its questions",
     ],
   },
 };

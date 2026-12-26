@@ -15,11 +15,11 @@ const COPY: Record<Exclude<Gate, "busy">, { title: (what: string, n: number) => 
   },
   upgrade: {
     title: (what, n) => `You've used your ${n} free AI ${what}`,
-    body: "Pick Starter or Growth to keep getting fresh AI reports, churn tracking and Ask Raay answers for any app.",
+    body: "Pick Starter or Growth to keep getting fresh AI reports, reply drafts and Ask Raay answers for any app.",
   },
   quota: {
     title: (what) => `You've used this month's AI ${what} on your plan`,
-    body: "Upgrade to Growth for 4× the monthly allowance, or wait for your plan to renew.",
+    body: "Your allowance resets on the 1st of next month. If you're on Starter, Growth gives you 4× the reports and 5× the questions.",
   },
 };
 

@@ -78,10 +78,10 @@ export default function FeatureBento() {
       </Tile>
 
       {/* Churn */}
-      <Tile className="md:col-span-2" title="Catch churn early" body="Find users who say they're leaving, and which rival app they're moving to.">
+      <Tile className="md:col-span-2" title="Catch churn early" body="Find users who say they're leaving, and which rival apps reviews mention.">
         <div className="w-full">
           <p className="text-sm">
-            <span className="font-semibold">11 users</span> <span className="text-ink-3">said they&apos;re leaving this week</span>
+            <span className="font-semibold">11 users</span> <span className="text-ink-3">said they&apos;re leaving in the latest reviews</span>
           </p>
           <div className="mt-3 flex flex-wrap gap-1.5">
             <Chip tone="neg">“uninstalling today”</Chip>
@@ -92,7 +92,7 @@ export default function FeatureBento() {
       </Tile>
 
       {/* Languages */}
-      <Tile className="md:col-span-2" title="Fluent in Hinglish" body="Reads English, Hinglish and Indian scripts, typos included, and replies in the user's own language.">
+      <Tile className="md:col-span-2" title="Fluent in Hinglish" body="Reads English, Hinglish and Indian scripts, typos included, and drafts replies in the user's own language.">
         <div className="w-full flex flex-wrap gap-2">
           {["English", "Hinglish", "हिंदी", "मराठी", "தமிழ்", "తెలుగు", "ಕನ್ನಡ", "বাংলা", "ગુજરાતી"].map((l) => (
             <span key={l} className="rounded-full border border-border px-3 py-1.5 text-sm">
@@ -103,7 +103,7 @@ export default function FeatureBento() {
       </Tile>
 
       {/* Releases */}
-      <Tile className="md:col-span-2" title="Know if the update fixed it" body="Every problem gets a verdict for your latest release.">
+      <Tile className="md:col-span-2" title="Know if the update fixed it" body="Each problem gets a verdict for your latest release, once there are enough reviews to compare.">
         <ul className="w-full space-y-2 text-sm">
           {[
             ["Payments & refunds", "Getting worse", "neg"],
@@ -120,10 +120,10 @@ export default function FeatureBento() {
       </Tile>
 
       {/* Share */}
-      <Tile className="md:col-span-6" visual="" title="Share it in one click" body="Send the weekly review to Slack, save a PDF for leadership, or export every labelled review to Excel.">
+      <Tile className="md:col-span-6" visual="" title="Share it in one click" body="Copy a digest to paste in Slack, save a PDF for leadership, or export every labelled review to Excel.">
         <div className="w-full grid gap-3 sm:grid-cols-4">
           {[
-            ["Slack digest", "Top 3 issues, posted to your channel"],
+            ["Slack digest", "Top 3 issues, ready to paste in"],
             ["PDF report", "For the weekly product review"],
             ["CSV export", "Every review, labelled, for Excel"],
             ["Compare rivals", "Up to 4 apps side by side"],

@@ -307,7 +307,7 @@ function Account() {
                 <p className="text-sm font-semibold text-accent">Top plan</p>
                 <h3 className="mt-2 text-2xl font-semibold tracking-tight">You&apos;re on Growth</h3>
                 <p className="mt-2 text-sm text-ink-2">
-                  You have Raay&apos;s biggest allowance, priority analysis and early access to alerts and the API.
+                  You have Raay&apos;s biggest allowance: 600 fresh AI reports and 5,000 Ask Raay questions a month.
                 </p>
               </>
             )}
