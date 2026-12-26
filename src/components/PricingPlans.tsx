@@ -88,7 +88,7 @@ export default function PricingPlans() {
         `${FREE_LIMITS.report} fresh AI reports, one-time`,
         `${FREE_LIMITS.question} Ask Raay questions, one-time`,
         "Unlimited cached reports",
-        "Full analytics dashboard",
+        "Full analytics, churn tab & exports",
       ],
     },
     ...(Object.keys(PLANS) as PlanKey[]).map((k) => ({
